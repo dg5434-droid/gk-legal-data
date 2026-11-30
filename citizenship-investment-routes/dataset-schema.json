@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Turkish Citizenship Investment Routes",
+  "identifier": "GK-LD-002",
+  "version": "0.6.0",
+  "description": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.",
+  "inLanguage": "en",
+  "creator": {
+    "@type": "Organization",
+    "name": "G&K Partners Law Firm",
+    "url": "https://www.gkconsultation.com/"
+  },
+  "dateModified": "2026-11-30",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Citizenship Implementation Regulation (2010/139), Article 20, pp. 5633–5634",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://dg5434-droid.github.io/gk-legal-data/citizenship-investment-routes/citizenship-investment-routes.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://dg5434-droid.github.io/gk-legal-data/citizenship-investment-routes/citizenship-investment-routes.csv"
+    }
+  ]
+}
