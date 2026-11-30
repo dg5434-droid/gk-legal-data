@@ -1,7 +1,7 @@
 {
   "dataset_id": "GK-LD-001",
   "title": "Investor Residence Permit — Presidential Decision No. 11994",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "as_of": "2026-11-30",
   "language": "en",
   "jurisdiction": "TR",
@@ -262,7 +262,7 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "license_scope": "Creative Commons Attribution 4.0 International (CC BY 4.0) applies to the original dataset and editorial summaries upon authorized public release. Third-party source materials are excluded.",
-  "legal_approval_provenance": "Attorney approval supplied in G&K CENTRAL on 30 November 2026 (legal content, CC BY 4.0 and conditional publication via existing WP 4007). Subsequent source comparison used the uploaded Official Gazette PDF; no online re-fetch or deployment.",
+  "legal_approval_provenance": "The dataset underwent attorney review on 30 November 2026. All 15 records were compared with an attorney-supplied three-page copy of Presidential Decision No. 11994. The official source URL was not independently retrieved during that comparison. Holding periods expressed in months are derived from Article 2. Separate implementing guidance and applicable investment-fund access and qualified-investor requirements were not independently verified.",
   "source_document_sha256": "54a24eae94f74568e00f7e45b1f9bcbd72d003318dfaad7fa997331bc2c02ea2",
   "source_document_pages": 3,
   "status": "APPROVED_FOR_PUBLIC_RELEASE",
