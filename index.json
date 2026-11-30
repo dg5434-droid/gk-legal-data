@@ -1,0 +1,17 @@
+{
+  "version": "0.4.0",
+  "status": "APPROVED_FOR_PUBLIC_RELEASE",
+  "datasets": [
+    {
+      "dataset_id": "GK-LD-001",
+      "title": "Investor Residence Permit — Presidential Decision No. 11994",
+      "version": "0.4.0",
+      "record_count": 15,
+      "json": "investor-residence-11994.json",
+      "csv": "investor-residence-11994.csv",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_scope": "Creative Commons Attribution 4.0 International (CC BY 4.0) applies to the original dataset and editorial summaries upon authorized public release. Third-party source materials are excluded."
+    }
+  ]
+}
