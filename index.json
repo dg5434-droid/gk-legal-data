@@ -11,7 +11,37 @@
       "csv": "investor-residence-11994.csv",
       "license": "CC-BY-4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "license_scope": "Creative Commons Attribution 4.0 International (CC BY 4.0) applies to the original dataset and editorial summaries upon authorized public release. Third-party source materials are excluded."
+      "license_scope": "Creative Commons Attribution 4.0 International (CC BY 4.0) applies to the original dataset and editorial summaries upon authorized public release. Third-party source materials are excluded.",
+      "landing_page": "https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/",
+      "github_pages": "https://dg5434-droid.github.io/gk-legal-data/",
+      "doi": "https://doi.org/10.5281/zenodo.24686659",
+      "concept_doi": "https://doi.org/10.5281/zenodo.24686658",
+      "zenodo_record": "https://zenodo.org/records/24686659",
+      "scope_limitations": "This dataset describes Decision No. 11994 only. Separate implementing guidance and other applicable regulatory requirements, including investment fund access and qualified-investor rules, have not been independently verified for this dataset. The stated minimum investment does not establish eligibility or entitlement to a residence permit.",
+      "sha256": {
+        "json": "b8353bb303c0d437d87737adce34653a29260fdf8cbecc06b358c099c5ca811c",
+        "csv": "5b81d883757dc6f862d9795a72e1819af44fb9f3b6081911dac754ba9697c91a"
+      }
+    },
+    {
+      "dataset_id": "GK-LD-002",
+      "title": "Turkish Citizenship Investment Routes",
+      "version": "0.6.0",
+      "record_count": 13,
+      "json": "citizenship-investment-routes/citizenship-investment-routes.json",
+      "csv": "citizenship-investment-routes/citizenship-investment-routes.csv",
+      "landing_page": "https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/",
+      "github_pages": "https://dg5434-droid.github.io/gk-legal-data/citizenship-investment-routes/",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_scope": "Original dataset and editorial summaries only; third-party source materials excluded.",
+      "scope_limitations": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.",
+      "sha256": {
+        "json": "3769965c2942cf1fb5c6bb01b00e59f4f261a3c002416628be865f8426419c64",
+        "csv": "b048f5bb8abec514e4c3a6c8a641fc50923156147d574a5d575e53686d93e859"
+      }
     }
-  ]
+  ],
+  "catalog_id": "GK-LEGAL-DATA-CENTER",
+  "description": "Institutional catalog of published G&K Partners legal reference datasets. Dataset versions are specified per entry."
 }
