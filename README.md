@@ -1,24 +1,17 @@
-# G&K Legal Data — GK-LD-001
+# G&K Legal Data — GK-LD-002
 
-## Investor Residence Permit — Presidential Decision No. 11994
+## Turkish Citizenship Investment Routes
 
-Version **0.4.0** · 15 records · English · Türkiye · Legal review date: 30 November 2026.
+Version 0.6.0 · 13 records · English · Türkiye · Source review: 30 November 2026.
 
-- [JSON dataset](investor-residence-11994.json)
-- [CSV dataset](investor-residence-11994.csv)
-- [Dataset catalog](index.json)
-- [License and attribution](LICENSE.md)
+A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.
+
+- [JSON dataset](citizenship-investment-routes.json)
+- [CSV dataset](citizenship-investment-routes.csv)
 - [Human-readable reference](index.html)
-- [SHA-256 checksums](SHA256SUMS.txt)
+- [License](LICENSE.md)
+- [Checksums](SHA256SUMS.txt)
 
-Decision dated 17 November 2026; published and effective on 18 November 2026, Official Gazette No. 33434. [Official source](https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-3.pdf).
+Publisher: G&K Partners Law Firm. [Official regulation](https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf). [SPK announcement of 26 October 2026](https://spk.gov.tr/duyurular/basin-duyurulari/2026/basin-duyurusu_2). [SPK bulletin 2026/85](https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf).
 
-All 15 records were compared with the three-page copy of the Official Gazette decision supplied for legal review on 30 November 2026. The source URL was not independently retrieved during that comparison. Retention periods in months are derived from Article 2, not expressly stated numerical periods.
-
-This dataset describes Decision No. 11994 only. Separate implementing guidance and other applicable regulatory requirements, including investment fund access and qualified-investor rules, have not been independently verified for this dataset. The stated minimum investment does not establish eligibility or entitlement to a residence permit.
-
-This is general legal research information, not individual legal, investment or tax advice. Blank CSV fields represent absent values or fields not applicable to the record; they are not zero. The four statutory categories are represented as five instrument types; each type has a three-year and five-year record. Five additional records describe the decision's scope and limitations.
-
-Creative Commons Attribution 4.0 International (CC BY 4.0) applies to the original dataset and editorial summaries upon authorized public release. Third-party source materials are excluded. See [license](https://creativecommons.org/licenses/by/4.0/).
-
-Publisher: G&K Partners Law Firm. Suggested citation: G&K Partners Law Firm (2026), *Investor Residence Permit — Presidential Decision No. 11994*, GK-LD-001, v0.4.0.
+Blank CSV fields mean not specified or not applicable, not zero. CC BY 4.0 applies to original dataset and summaries only.
