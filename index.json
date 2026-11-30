@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "status": "APPROVED_FOR_PUBLIC_RELEASE",
   "datasets": [
     {
       "dataset_id": "GK-LD-001",
       "title": "Investor Residence Permit — Presidential Decision No. 11994",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "record_count": 15,
       "json": "investor-residence-11994.json",
       "csv": "investor-residence-11994.csv",
