@@ -38,7 +38,9 @@
       "name": "Turkish Citizenship Investment Routes",
       "version": "0.6.0",
       "url": "https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/",
-      "description": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice."
+      "description": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.",
+      "sameAs": "https://doi.org/10.5281/zenodo.24801582",
+      "citation": "https://doi.org/10.5281/zenodo.24801581"
     }
   ]
 }
