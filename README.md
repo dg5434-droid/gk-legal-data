@@ -24,7 +24,7 @@ For GK-LD-001: G&K Partners Law Firm (2026), *Investor Residence Permit — Pres
 - Concept DOI: https://doi.org/10.5281/zenodo.24686658
 - Zenodo record: https://zenodo.org/records/24686659
 
-For GK-LD-002: G&K Partners Law Firm (2026), *Turkish Citizenship Investment Routes*, GK-LD-002, version 0.6.0. Cite its existing landing page and version. The GK-LD-001 DOI does **not** identify GK-LD-002 or this entire repository.
+For GK-LD-002: G&K Partners Law Firm (2026), *Turkish Citizenship Investment Routes*, GK-LD-002, version 0.6.0. Published on 4 December 2026. Version DOI: https://doi.org/10.5281/zenodo.24801582. Concept DOI: https://doi.org/10.5281/zenodo.24801581. Zenodo record: https://zenodo.org/records/24801582. The GK-LD-001 DOI does **not** identify GK-LD-002 or this entire repository.
 
 `CITATION.cff` describes repository-level citation; dataset-specific references remain separate. `codemeta.json` describes this data collection without representing it as a software application. `datapackage.json` lists the four existing data resources with their published SHA-256 values.
 
