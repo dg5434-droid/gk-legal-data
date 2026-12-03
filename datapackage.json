@@ -1,0 +1,76 @@
+{
+  "profile": "data-package",
+  "name": "gk-legal-data",
+  "id": "https://github.com/dg5434-droid/gk-legal-data",
+  "title": "G&K Partners Law Firm — Open Legal Data Collection",
+  "homepage": "https://www.gkconsultation.com/legal-data-center/",
+  "description": "Two existing datasets represented by four JSON/CSV resources. Formats are not independent datasets. Record-level legal limitations and review dates are retained.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Original datasets and editorial summaries only; third-party sources excluded"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "G&K Partners Law Firm",
+      "path": "https://www.gkconsultation.com/",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "gk-ld-001-json",
+      "path": "investor-residence-11994.json",
+      "title": "Investor Residence Permit — Presidential Decision No. 11994 (JSON)",
+      "description": "This dataset describes Decision No. 11994 only. Separate implementing guidance and other applicable regulatory requirements, including investment fund access and qualified-investor rules, have not been independently verified for this dataset. The stated minimum investment does not establish eligibility or entitlement to a residence permit.",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 15032,
+      "hash": "sha256:b8353bb303c0d437d87737adce34653a29260fdf8cbecc06b358c099c5ca811c",
+      "dataset_id": "GK-LD-001",
+      "dataset_version": "0.4.1"
+    },
+    {
+      "name": "gk-ld-001-csv",
+      "path": "investor-residence-11994.csv",
+      "title": "Investor Residence Permit — Presidential Decision No. 11994 (CSV)",
+      "description": "This dataset describes Decision No. 11994 only. Separate implementing guidance and other applicable regulatory requirements, including investment fund access and qualified-investor rules, have not been independently verified for this dataset. The stated minimum investment does not establish eligibility or entitlement to a residence permit.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7076,
+      "hash": "sha256:5b81d883757dc6f862d9795a72e1819af44fb9f3b6081911dac754ba9697c91a",
+      "dataset_id": "GK-LD-001",
+      "dataset_version": "0.4.1"
+    },
+    {
+      "name": "gk-ld-002-json",
+      "path": "citizenship-investment-routes/citizenship-investment-routes.json",
+      "title": "Turkish Citizenship Investment Routes (JSON)",
+      "description": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 22077,
+      "hash": "sha256:3769965c2942cf1fb5c6bb01b00e59f4f261a3c002416628be865f8426419c64",
+      "dataset_id": "GK-LD-002",
+      "dataset_version": "0.6.0"
+    },
+    {
+      "name": "gk-ld-002-csv",
+      "path": "citizenship-investment-routes/citizenship-investment-routes.csv",
+      "title": "Turkish Citizenship Investment Routes (CSV)",
+      "description": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 15016,
+      "hash": "sha256:b048f5bb8abec514e4c3a6c8a641fc50923156147d574a5d575e53686d93e859",
+      "dataset_id": "GK-LD-002",
+      "dataset_version": "0.6.0"
+    }
+  ]
+}

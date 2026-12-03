@@ -1,24 +1,52 @@
-# G&K Legal Data — GK-LD-001
+# G&K Partners Law Firm — Open Legal Data
 
-## Investor Residence Permit — Presidential Decision No. 11994
+Source-based English legal reference datasets on Turkish investor residence and investment citizenship. Maintained by G&K Partners Law Firm, Istanbul, Türkiye.
 
-Version **0.4.0** · 15 records · English · Türkiye · Legal review date: 30 November 2026.
+- [Legal Data Center](https://www.gkconsultation.com/legal-data-center/)
+- [Legal Index](https://www.gkconsultation.com/legal-index/)
+- [Official firm website](https://www.gkconsultation.com/)
+- [Machine-readable catalogue](https://dg5434-droid.github.io/gk-legal-data/index.json)
 
-- [JSON dataset](investor-residence-11994.json)
-- [CSV dataset](investor-residence-11994.csv)
-- [Dataset catalog](index.json)
-- [License and attribution](LICENSE.md)
-- [Human-readable reference](index.html)
-- [SHA-256 checksums](SHA256SUMS.txt)
+## Existing datasets
 
-Decision dated 17 November 2026; published and effective on 18 November 2026, Official Gazette No. 33434. [Official source](https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-3.pdf).
+| Dataset | Version | Records | Files | Human-readable reference |
+|---|---|---:|---|---|
+| GK-LD-001 — Investor Residence Permit — Presidential Decision No. 11994 | 0.4.1 | 15 | [JSON](investor-residence-11994.json) · [CSV](investor-residence-11994.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/) |
+| GK-LD-002 — Turkish Citizenship Investment Routes | 0.6.0 | 13 | [JSON](citizenship-investment-routes/citizenship-investment-routes.json) · [CSV](citizenship-investment-routes/citizenship-investment-routes.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/) |
 
-All 15 records were compared with the three-page copy of the Official Gazette decision supplied for legal review on 30 November 2026. The source URL was not independently retrieved during that comparison. Retention periods in months are derived from Article 2, not expressly stated numerical periods.
+These are two datasets. JSON and CSV are alternative representations, not additional datasets. Existing paths, record identifiers and release files remain unchanged. Per-dataset versions in `index.json` take precedence over the catalogue's legacy top-level version.
+
+## Citation and persistent identifiers
+
+For GK-LD-001: G&K Partners Law Firm (2026), *Investor Residence Permit — Presidential Decision No. 11994*, GK-LD-001, version 0.4.1. https://doi.org/10.5281/zenodo.24686659
+
+- Version DOI: https://doi.org/10.5281/zenodo.24686659
+- Concept DOI: https://doi.org/10.5281/zenodo.24686658
+- Zenodo record: https://zenodo.org/records/24686659
+
+For GK-LD-002: G&K Partners Law Firm (2026), *Turkish Citizenship Investment Routes*, GK-LD-002, version 0.6.0. Cite its existing landing page and version. The GK-LD-001 DOI does **not** identify GK-LD-002 or this entire repository.
+
+`CITATION.cff` describes repository-level citation; dataset-specific references remain separate. `codemeta.json` describes this data collection without representing it as a software application. `datapackage.json` lists the four existing data resources with their published SHA-256 values.
+
+## Sources, methodology and limits
+
+### GK-LD-001
 
 This dataset describes Decision No. 11994 only. Separate implementing guidance and other applicable regulatory requirements, including investment fund access and qualified-investor rules, have not been independently verified for this dataset. The stated minimum investment does not establish eligibility or entitlement to a residence permit.
 
-This is general legal research information, not individual legal, investment or tax advice. Blank CSV fields represent absent values or fields not applicable to the record; they are not zero. The four statutory categories are represented as five instrument types; each type has a three-year and five-year record. Five additional records describe the decision's scope and limitations.
+### GK-LD-002
 
-Creative Commons Attribution 4.0 International (CC BY 4.0) applies to the original dataset and editorial summaries upon authorized public release. Third-party source materials are excluded. See [license](https://creativecommons.org/licenses/by/4.0/).
+A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.
 
-Publisher: G&K Partners Law Firm. Suggested citation: G&K Partners Law Firm (2026), *Investor Residence Permit — Presidential Decision No. 11994*, GK-LD-001, v0.4.0.
+Source review dates and record-level references are retained in the released JSON. A source review date is not a certification of unchanged law or individual eligibility. Blank CSV fields mean absent or inapplicable information, not zero. Derived holding periods are distinguished in the records from expressly stated legal text. No processing-time guarantee, client outcome or official-government status is claimed.
+
+- [Decision No. 11994 — Official Gazette](https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-3.pdf)
+- [Citizenship Implementation Regulation](https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf)
+
+## License
+
+CC BY 4.0 applies to G&K's original datasets and editorial summaries. Third-party official sources are excluded. See [license](LICENSE.md) and the dataset-specific license statements. The historical version wording in existing license files does not renumber either dataset.
+
+## Release governance
+
+Metadata maintenance does not publish a new dataset version, create a DOI or amend an existing Zenodo record. `.zenodo.json` is scoped to the existing GK-LD-001 archival identity, not GK-LD-002. Do not create a GitHub release or invoke Zenodo publication without the separate applicable approval and an authenticated check for existing records and drafts.

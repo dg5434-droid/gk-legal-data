@@ -1,0 +1,44 @@
+{
+  "@context": [
+    "https://w3id.org/codemeta/3.0",
+    "https://schema.org"
+  ],
+  "@type": "Dataset",
+  "name": "G&K Partners Law Firm — Open Legal Data Collection",
+  "url": "https://www.gkconsultation.com/legal-data-center/",
+  "identifier": "GK-LEGAL-DATA-CENTER",
+  "description": "Repository metadata for two existing legal datasets, not a software application. Original datasets and editorial summaries only; third-party source materials excluded. Dataset-specific scope limitations and review dates remain unchanged.",
+  "creator": {
+    "@type": "Organization",
+    "name": "G&K Partners Law Firm",
+    "url": "https://www.gkconsultation.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "G&K Partners Law Firm",
+    "url": "https://www.gkconsultation.com/"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "inLanguage": "en",
+  "sameAs": "https://github.com/dg5434-droid/gk-legal-data",
+  "hasPart": [
+    {
+      "@type": "Dataset",
+      "identifier": "GK-LD-001",
+      "name": "Investor Residence Permit — Presidential Decision No. 11994",
+      "version": "0.4.1",
+      "url": "https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/",
+      "description": "This dataset describes Decision No. 11994 only. Separate implementing guidance and other applicable regulatory requirements, including investment fund access and qualified-investor rules, have not been independently verified for this dataset. The stated minimum investment does not establish eligibility or entitlement to a residence permit.",
+      "sameAs": "https://doi.org/10.5281/zenodo.24686659",
+      "citation": "https://doi.org/10.5281/zenodo.24686658"
+    },
+    {
+      "@type": "Dataset",
+      "identifier": "GK-LD-002",
+      "name": "Turkish Citizenship Investment Routes",
+      "version": "0.6.0",
+      "url": "https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/",
+      "description": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice."
+    }
+  ]
+}

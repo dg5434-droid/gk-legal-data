@@ -1,0 +1,40 @@
+{
+  "upload_type": "dataset",
+  "title": "GK-LD-001: Investor Residence Permit under Turkish Presidential Decision No. 11994",
+  "creators": [
+    {
+      "name": "G&K Partners Law Firm",
+      "affiliation": "Istanbul, Türkiye"
+    }
+  ],
+  "description": "GK-LD-001 is a 15-record English legal reference dataset describing the investor residence permit framework under Turkish Presidential Decision No. 11994. It records qualifying investment instruments, USD 150,000 and USD 200,000 thresholds, three-year and five-year permit durations, corresponding holding periods derived from Article 2, competent confirming authorities, family coverage, and the distinction between investor residence permits and exceptional acquisition of Turkish citizenship. The approved records were compared with an attorney-supplied three-page Official Gazette copy of the decision. This release does not independently verify separate implementing guidance or all other applicable regulatory conditions, including investment-fund access and qualified-investor requirements. Stated investment thresholds do not establish individual eligibility or an entitlement to residence. This is a legal reference dataset, not an official government publication or individual legal advice. JSON and CSV contain the same approved 15 records; version 0.4.1 changes public provenance metadata only; all 15 substantive records remain unchanged.",
+  "version": "0.4.1",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Türkiye",
+    "Turkey",
+    "investor residence permit",
+    "Presidential Decision No. 11994",
+    "investment immigration",
+    "legal data",
+    "residence permit holding period",
+    "Law No. 6458",
+    "GK-LD-001"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/",
+      "relation": "isDescribedBy"
+    },
+    {
+      "identifier": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-3.pdf",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/dg5434-droid/gk-legal-data",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "notes": "Metadata describes GK-LD-001 only. Existing version DOI: 10.5281/zenodo.24686659; concept DOI: 10.5281/zenodo.24686658. Neither DOI identifies GK-LD-002 or the whole repository. No new release or deposit is authorized by this metadata file. Third-party source materials are excluded from the license."
+}

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite the specific dataset and version used. Repository-level citation
+  does not replace the GK-LD-001 DOI citation.
+title: G&K Partners Law Firm — Open Legal Data Collection
+authors:
+- name: G&K Partners Law Firm
+  website: https://www.gkconsultation.com/
+url: https://www.gkconsultation.com/legal-data-center/
+repository-code: https://github.com/dg5434-droid/gk-legal-data
+license: CC-BY-4.0
+abstract: Two source-based legal reference datasets. Original summaries are CC BY
+  4.0; third-party source materials are excluded. Dataset-specific limitations remain
+  applicable.
+references:
+- type: data
+  title: Investor Residence Permit — Presidential Decision No. 11994
+  authors:
+  - name: G&K Partners Law Firm
+  version: 0.4.1
+  doi: 10.5281/zenodo.24686659
+  url: https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/
+- type: data
+  title: Turkish Citizenship Investment Routes
+  authors:
+  - name: G&K Partners Law Firm
+  version: 0.6.0
+  url: https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/
