@@ -39,7 +39,10 @@
       "sha256": {
         "json": "3769965c2942cf1fb5c6bb01b00e59f4f261a3c002416628be865f8426419c64",
         "csv": "b048f5bb8abec514e4c3a6c8a641fc50923156147d574a5d575e53686d93e859"
-      }
+      },
+      "doi": "https://doi.org/10.5281/zenodo.24801582",
+      "concept_doi": "https://doi.org/10.5281/zenodo.24801581",
+      "zenodo_record": "https://zenodo.org/records/24801582"
     }
   ],
   "catalog_id": "GK-LEGAL-DATA-CENTER",
