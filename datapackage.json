@@ -57,7 +57,8 @@
       "bytes": 22077,
       "hash": "sha256:3769965c2942cf1fb5c6bb01b00e59f4f261a3c002416628be865f8426419c64",
       "dataset_id": "GK-LD-002",
-      "dataset_version": "0.6.0"
+      "dataset_version": "0.6.0",
+      "doi": "https://doi.org/10.5281/zenodo.24801582"
     },
     {
       "name": "gk-ld-002-csv",
@@ -70,7 +71,8 @@
       "bytes": 15016,
       "hash": "sha256:b048f5bb8abec514e4c3a6c8a641fc50923156147d574a5d575e53686d93e859",
       "dataset_id": "GK-LD-002",
-      "dataset_version": "0.6.0"
+      "dataset_version": "0.6.0",
+      "doi": "https://doi.org/10.5281/zenodo.24801582"
     }
   ]
 }
