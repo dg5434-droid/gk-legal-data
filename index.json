@@ -35,14 +35,25 @@
       "license": "CC-BY-4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "license_scope": "Original dataset and editorial summaries only; third-party source materials excluded.",
-      "scope_limitations": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.",
+      "scope_limitations": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The 13 records reflect the Article 20 text reviewed on 30 November 2026. On 13 December 2026, the Ministry of Justice UYAP amendment table for Regulation 2010/139 showed Decision No. 7938, effective 12 December 2023, as the latest amendment to Article 20. No later amendment was identified in the sources checked. This follow-up covered amendment history only. The consolidated PDF could not be retrieved again, and no exhaustive Gazette review is claimed. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.",
       "sha256": {
         "json": "3769965c2942cf1fb5c6bb01b00e59f4f261a3c002416628be865f8426419c64",
         "csv": "b048f5bb8abec514e4c3a6c8a641fc50923156147d574a5d575e53686d93e859"
       },
       "doi": "https://doi.org/10.5281/zenodo.24801582",
       "concept_doi": "https://doi.org/10.5281/zenodo.24801581",
-      "zenodo_record": "https://zenodo.org/records/24801582"
+      "zenodo_record": "https://zenodo.org/records/24801582",
+      "amendment_review": {
+        "reviewed_on": "2026-12-13",
+        "scope": "Article 20 amendment history only",
+        "latest_amendment_identified": "7938",
+        "effective_on": "2023-12-12",
+        "sources": [
+          "https://mevzuat.adalet.gov.tr/mevzuat/116845",
+          "https://www.resmigazete.gov.tr/eskiler/2023/12/20231212-31.pdf"
+        ],
+        "applies_to_version": "0.6.0"
+      }
     }
   ],
   "catalog_id": "GK-LEGAL-DATA-CENTER",

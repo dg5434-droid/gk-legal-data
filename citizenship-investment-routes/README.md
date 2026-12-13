@@ -4,7 +4,9 @@
 
 Version 0.6.0 · 13 records · English · Türkiye · Source review: 30 November 2026.
 
-A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.
+A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The 13 records reflect the Article 20 text reviewed on 30 November 2026. On 13 December 2026, the Ministry of Justice UYAP amendment table for Regulation 2010/139 showed Decision No. 7938, effective 12 December 2023, as the latest amendment to Article 20. No later amendment was identified in the sources checked. This follow-up covered amendment history only. The consolidated PDF could not be retrieved again, and no exhaustive Gazette review is claimed. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.
+
+13 December 2026 · Amendment check for v0.6.0 · [UYAP amendment table](https://mevzuat.adalet.gov.tr/mevzuat/116845) · [Official Gazette, Decision 7938](https://www.resmigazete.gov.tr/eskiler/2023/12/20231212-31.pdf). Archived JSON, CSV and DOI unchanged.
 
 - [JSON dataset](citizenship-investment-routes.json)
 - [CSV dataset](citizenship-investment-routes.csv)
