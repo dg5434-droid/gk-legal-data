@@ -262,15 +262,15 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "license_scope": "Creative Commons Attribution 4.0 International (CC BY 4.0) applies to the original dataset and editorial summaries upon authorized public release. Third-party source materials are excluded.",
-  "legal_approval_provenance": "Substantive attorney approval of the 15 records occurred on 30 November 2026 (v0.4.1). Direct Official Gazette URL fetch and visual parity verification were completed on 29 December 2026 (v0.5.0 STAGED). All 15 substantive rule parameters remain unchanged; separate implementing guidance and individual eligibility require case-specific verification.",
+  "legal_approval_provenance": "Substantive attorney approval of the 15 records occurred on 30 November 2026 (v0.4.1). Direct Official Gazette URL fetch and visual parity verification were completed on 29 December 2026 (v0.5.0). All 15 substantive rule parameters remain unchanged; separate implementing guidance and individual eligibility require case-specific verification.",
   "source_document_sha256": "c9df852fd66992f01aa91de8c54137fdb1370b2542885b1822de49d725a7baa3",
   "source_document_pages": 3,
-  "status": "STAGED",
+  "status": "PUBLISHED",
   "scope_limitations": "This dataset describes Presidential Decision No. 11994 (Official Gazette No. 33434, 18 November 2026) only, verified directly against the live Official Gazette PDF on 29 December 2026. Separate Ministry of Interior implementing rules (Art. 3), individual bank/regulator operational circulars, and separate SPK qualified-investor access requirements for GYF/GSYF units (including SPK Principle Decisions i-SPK.37.10 of 26 October 2026 and i-SPK.37.11 of 25 November 2026) are not governed by Decision No. 11994 itself and must be verified separately. Stated minimum thresholds do not establish entitlement to a residence permit.",
   "source_document_bytes": 180082,
   "prior_published_version": "0.4.1",
   "prior_version_doi": "https://doi.org/10.5281/zenodo.24686659",
   "concept_doi": "https://doi.org/10.5281/zenodo.24686658",
   "version_doi": null,
-  "zenodo_status": "STAGED_PENDING_RELEASE_DO_NOT_ASSIGN_PRIOR_VERSION_DOI"
+  "zenodo_status": "NO_VERSION_DOI_ASSIGNED"
 }

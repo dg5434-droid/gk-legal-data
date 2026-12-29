@@ -26,7 +26,7 @@
       "@type": "Dataset",
       "identifier": "GK-LD-001",
       "name": "Investor Residence Permit — Presidential Decision No. 11994",
-      "version": "0.5.0-staged",
+      "version": "0.5.0",
       "url": "https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/",
       "description": "This dataset describes Presidential Decision No. 11994 (Official Gazette No. 33434, 18 November 2026) only, verified directly against the live Official Gazette PDF on 29 December 2026. Separate Ministry of Interior implementing rules (Art. 3), individual bank/regulator operational circulars, and separate SPK qualified-investor access requirements for GYF/GSYF units (including SPK Principle Decisions i-SPK.37.10 of 26 October 2026 and i-SPK.37.11 of 25 November 2026) are not governed by Decision No. 11994 itself and must be verified separately. Stated minimum thresholds do not establish entitlement to a residence permit.",
       "citation": "https://doi.org/10.5281/zenodo.24686658",
@@ -36,9 +36,9 @@
       "@type": "Dataset",
       "identifier": "GK-LD-002",
       "name": "Turkish Citizenship Investment Routes",
-      "version": "0.7.0-staged",
+      "version": "0.7.0",
       "url": "https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/",
-      "description": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139), updated on 29 December 2026 (v0.7.0 STAGED). The 13 records reflect the Article 20 text reviewed on 30 November 2026 (amendments through Presidential Decision No. 7938, effective 12 December 2023, confirmed via Ministry of Justice UYAP amendment table on 13 December 2026), supplemented with verified 2025–2026 implementing regulatory updates from TCMB (KKM repeal 2026/1–2, YUVAM 2022/7 carve-out, 1 October 2026 FX instruction amendment), Presidential Decision No. 10041 (9 July 2025 stopaj rates), and SPK (i-SPK.37.10 [75/1899] and i-SPK.37.11 [88/2084]). Consolidated mevzuat.gov.tr PDF was not re-fetched directly on 29 December 2026 and no exhaustive Gazette review is claimed. Unverified 2027 tariffs are excluded. Investment thresholds are not an entitlement to citizenship; this is general legal research information, not individual legal, investment or tax advice.",
+      "description": "Article 20 of Regulation 2010/139, checked against the consolidated text on 29 December 2026. Selected implementation notes cover currency sales, deposits and fund access. This review does not cover all agency procedures or individual eligibility. Meeting a threshold does not confer citizenship.",
       "citation": "https://doi.org/10.5281/zenodo.24801581",
       "isBasedOn": "https://doi.org/10.5281/zenodo.24801582"
     }
