@@ -2,7 +2,7 @@
 
 ## Turkish Citizenship Investment Routes
 
-Version 0.6.0 · 13 records · English · Türkiye · Source review: 30 November 2026.
+Version 0.7.0 (staged, 29 December 2026) · 13 records · English · Türkiye · Source review: 30 November 2026.
 
 A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The 13 records reflect the Article 20 text reviewed on 30 November 2026. On 13 December 2026, the Ministry of Justice UYAP amendment table for Regulation 2010/139 showed Decision No. 7938, effective 12 December 2023, as the latest amendment to Article 20. No later amendment was identified in the sources checked. This follow-up covered amendment history only. The consolidated PDF could not be retrieved again, and no exhaustive Gazette review is claimed. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.
 

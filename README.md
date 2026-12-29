@@ -7,48 +7,48 @@ Source-based English legal reference datasets on Turkish investor residence and 
 - [Official firm website](https://www.gkconsultation.com/)
 - [Machine-readable catalogue](https://dg5434-droid.github.io/gk-legal-data/index.json)
 
-## Existing datasets
+**Review copy.** The [local catalogue](index.json) lists the proposed versions. GitHub Pages and archived DOIs refer to previously published data.
 
-| Dataset | Version | Records | Files | Human-readable reference |
-|---|---|---:|---|---|
-| GK-LD-001 — Investor Residence Permit — Presidential Decision No. 11994 | 0.4.1 | 15 | [JSON](investor-residence-11994.json) · [CSV](investor-residence-11994.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/) |
-| GK-LD-002 — Turkish Citizenship Investment Routes | 0.6.0 | 13 | [JSON](citizenship-investment-routes/citizenship-investment-routes.json) · [CSV](citizenship-investment-routes/citizenship-investment-routes.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/) |
+## Datasets (Staged Release Handover — 29 December 2026)
 
-These are two datasets. JSON and CSV are alternative representations, not additional datasets. Existing paths, record identifiers and release files remain unchanged. Per-dataset versions in `index.json` take precedence over the catalogue's legacy top-level version.
+| Dataset | Staged Version | Prior Published Version (Zenodo) | Records | Files | Human-readable reference |
+|---|---|---|---|---:|---|
+| GK-LD-001 — Investor Residence Permit — Presidential Decision No. 11994 | `0.5.0` (**STAGED**) | `0.4.1` (`10.5281/zenodo.24686659`) | 15 | [JSON](investor-residence-11994.json) · [CSV](investor-residence-11994.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/) |
+| GK-LD-002 — Turkish Citizenship Investment Routes | `0.7.0` (**STAGED**) | `0.6.0` (`10.5281/zenodo.24801582`) | 13 | [JSON](citizenship-investment-routes/citizenship-investment-routes.json) · [CSV](citizenship-investment-routes/citizenship-investment-routes.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/) |
 
-## Citation and persistent identifiers
+These are two datasets. JSON and CSV are alternative representations, not additional datasets. Existing paths and record identifiers remain unchanged. Per-dataset versions in `index.json` take precedence over legacy top-level fields.
 
-For GK-LD-001: G&K Partners Law Firm (2026), *Investor Residence Permit — Presidential Decision No. 11994*, GK-LD-001, version 0.4.1. https://doi.org/10.5281/zenodo.24686659
+## Citation and persistent identifiers (Strict DOI Separation)
 
-- Version DOI: https://doi.org/10.5281/zenodo.24686659
-- Concept DOI: https://doi.org/10.5281/zenodo.24686658
-- Zenodo record: https://zenodo.org/records/24686659
+> **Important DOI Governance Notice:** Versions `0.5.0` (GK-LD-001) and `0.7.0` (GK-LD-002) are marked **STAGED** pending GitHub release and Zenodo archiving. Existing Zenodo version DOIs identify **only** the previously archived versions (`0.4.1` and `0.6.0`) and are **not** attributed to the staged releases.
 
-For GK-LD-002: G&K Partners Law Firm (2026), *Turkish Citizenship Investment Routes*, GK-LD-002, version 0.6.0. Published on 4 December 2026. Version DOI: https://doi.org/10.5281/zenodo.24801582. Concept DOI: https://doi.org/10.5281/zenodo.24801581. Zenodo record: https://zenodo.org/records/24801582. The GK-LD-001 DOI does **not** identify GK-LD-002 or this entire repository.
+- **GK-LD-001 (Concept DOI — all versions):** https://doi.org/10.5281/zenodo.24686658
+  - Prior archived `v0.4.1` Version DOI: https://doi.org/10.5281/zenodo.24686659
+  - Staged `v0.5.0` Version DOI: *Pending Zenodo mint after GitHub release*
+- **GK-LD-002 (Concept DOI — all versions):** https://doi.org/10.5281/zenodo.24801581
+  - Prior archived `v0.6.0` Version DOI (published 4 December 2026): https://doi.org/10.5281/zenodo.24801582
+  - Staged `v0.7.0` Version DOI: *Pending Zenodo mint after GitHub release*
 
-`CITATION.cff` describes repository-level citation; dataset-specific references remain separate. `codemeta.json` describes this data collection without representing it as a software application. `datapackage.json` lists the four existing data resources with their published SHA-256 values.
+`CITATION.cff` describes repository-level citation and links only the Concept DOIs plus clearly labeled prior archived versions. `codemeta.json` describes this data collection without representing it as a software application. `datapackage.json` lists the four data resources with their verified `2026-12-29` SHA-256 values and byte sizes.
 
-## Sources, methodology and limits
+## Sources, methodology and verification boundaries
 
-### GK-LD-001
+### GK-LD-001 (`v0.5.0` — STAGED)
+- **Direct Official Gazette PDF Verified (`2026-12-29`):** [https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-3.pdf](https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-3.pdf) (`HTTP 200 OK`, `180,082` bytes, 3 pages, `SHA-256: c9df852fd66992f01aa91de8c54137fdb1370b2542885b1822de49d725a7baa3`). All 15 substantive records visually verified against Articles 1–6 and Annex (`LİSTE`) of Decision No. 11994.
+- **Verification Boundary:** Separate Ministry of Interior implementing rules under Article 3, individual bank onboarding protocols, and SPK qualified-investor fund-access criteria (`i-SPK.37.10` / `i-SPK.37.11`) lie outside Decision No. 11994 and require separate case-specific verification. Retention months (`18` / `30`) remain derived from Article 2.
 
-This dataset describes Decision No. 11994 only. Separate implementing guidance and other applicable regulatory requirements, including investment fund access and qualified-investor rules, have not been independently verified for this dataset. The stated minimum investment does not establish eligibility or entitlement to a residence permit.
+### GK-LD-002 (`v0.7.0` — STAGED)
+- **Statutory Basis:** Article 20 of the Citizenship Implementation Regulation (Decree No. 2010/139), latest identified statutory amendment: Presidential Decision No. 7938 (effective 12 December 2023; confirmed via [UYAP amendment table](https://mevzuat.adalet.gov.tr/mevzuat/116845) on 13 December 2026 and [Official Gazette Decision 7938](https://www.resmigazete.gov.tr/eskiler/2023/12/20231212-31.pdf)).
+- **Verified Post-2023 Implementing Updates Integrated (`2026-12-29`):**
+  - TCMB KKM discontinuation (corporate `15 Feb 2025`; individual `23 Aug 2025` Press Release `2025-45` excluding YUVAM) and formal repeal of Communiqués `2021/14` & `2021/16` via Communiqués `2026/1` & `2026/2` (`24 Jan 2026`); YUVAM `2022/7` carve-out subject to written bank confirmation.
+  - TCMB Citizenship FX Instruction (`16 May 2022`, amended effective `1 Oct 2026`).
+  - Presidential Decision No. `10041` (`9 Jul 2025`, Official Gazette No. `32951`): standard TL deposit/participation withholding tax (`17.5%` / `15%` / `10%`).
+  - SPK Principle Decisions `i-SPK.37.10` (`75/1899`, `26 Oct 2026`: TRY 50M financial-asset / TRY 25M quarterly trading-volume criteria) and `i-SPK.37.11` (`88/2084`, `25 Nov 2026`: narrow GSYF carve-out for Laws No. `4691`/`5746` and pre-26 Oct 2026 commitments).
+- **Verification Boundary:** Consolidated `mevzuat.gov.tr` PDF was not re-fetched directly on 29 December 2026; no exhaustive Official Gazette audit is claimed; unverified 2027 tariffs are excluded.
 
-### GK-LD-002
+## Related G&K Partners Canonical Guides
+- [Turkish Citizenship by Investment](https://www.gkconsultation.com/turkish-citizenship-by-investment/) · [Real Estate](https://www.gkconsultation.com/turkish-citizenship-by-investment/real-estate/) · [Bank Deposit](https://www.gkconsultation.com/turkish-citizenship-by-investment/bank-deposit/) · [Investment Funds (GYF & GSYF)](https://www.gkconsultation.com/turkish-citizenship-by-investment/investment-funds/) · [Fixed Capital](https://www.gkconsultation.com/turkish-citizenship-by-investment/fixed-capital/) · [Employment Creation](https://www.gkconsultation.com/turkish-citizenship-by-investment/employment-creation/)
+- [Turkey Investor Residence Permit (Decision No. 11994)](https://www.gkconsultation.com/turkey-investor-residence-permit/) · [Turkish Citizenship Lawyer (Istanbul)](https://www.gkconsultation.com/turkish-citizenship-legal-representation/)
 
-A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The 13 records reflect the Article 20 text reviewed on 30 November 2026. On 13 December 2026, the Ministry of Justice UYAP amendment table for Regulation 2010/139 showed Decision No. 7938, effective 12 December 2023, as the latest amendment to Article 20. No later amendment was identified in the sources checked. This follow-up covered amendment history only. The consolidated PDF could not be retrieved again, and no exhaustive Gazette review is claimed. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.
-
-13 December 2026 · Amendment check for v0.6.0 · [UYAP amendment table](https://mevzuat.adalet.gov.tr/mevzuat/116845) · [Official Gazette, Decision 7938](https://www.resmigazete.gov.tr/eskiler/2023/12/20231212-31.pdf). Archived JSON, CSV and DOI unchanged.
-
-Source review dates and record-level references are retained in the released JSON. A source review date is not a certification of unchanged law or individual eligibility. Blank CSV fields mean absent or inapplicable information, not zero. Derived holding periods are distinguished in the records from expressly stated legal text. No processing-time guarantee, client outcome or official-government status is claimed.
-
-- [Decision No. 11994 — Official Gazette](https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-3.pdf)
-- [Citizenship Implementation Regulation](https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf)
-
-## License
-
-CC BY 4.0 applies to G&K's original datasets and editorial summaries. Third-party official sources are excluded. See [license](LICENSE.md) and the dataset-specific license statements. The historical version wording in existing license files does not renumber either dataset.
-
-## Release governance
-
-Metadata maintenance does not publish a new dataset version, create a DOI or amend an existing Zenodo record. `.zenodo.json` is scoped to the existing GK-LD-001 archival identity, not GK-LD-002. Do not create a GitHub release or invoke Zenodo publication without the separate applicable approval and an authenticated check for existing records and drafts.
+## License & Release Governance
+CC BY 4.0 applies to G&K's original datasets and editorial summaries only; third-party official sources are excluded (see [LICENSE.md](LICENSE.md)). `.zenodo.json` remains scoped strictly to the existing GK-LD-001 archival identity. Do not create a GitHub release or mint a Zenodo DOI without separate release verification.

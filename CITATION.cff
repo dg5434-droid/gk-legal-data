@@ -1,7 +1,6 @@
 cff-version: 1.2.0
 type: dataset
-message: Please cite the specific dataset and version used. Repository-level citation
-  does not replace the GK-LD-001 DOI citation.
+message: Please cite the specific dataset and version used. Staged versions (GK-LD-001 v0.5.0 and GK-LD-002 v0.7.0) do not yet have version-specific Zenodo DOIs; cite Concept DOIs for all versions or prior version DOIs only when citing v0.4.1 / v0.6.0.
 title: G&K Partners Law Firm — Open Legal Data Collection
 authors:
 - name: G&K Partners Law Firm
@@ -9,22 +8,19 @@ authors:
 url: https://www.gkconsultation.com/legal-data-center/
 repository-code: https://github.com/dg5434-droid/gk-legal-data
 license: CC-BY-4.0
-abstract: Two source-based legal reference datasets. Original summaries are CC BY
-  4.0; third-party source materials are excluded. Dataset-specific limitations remain
-  applicable.
+abstract: Two source-based legal reference datasets (GK-LD-001 v0.5.0 STAGED and GK-LD-002 v0.7.0 STAGED). Original summaries are CC BY 4.0; third-party official source materials are excluded. Dataset-specific scope limitations remain applicable.
 references:
 - type: data
-  title: Investor Residence Permit — Presidential Decision No. 11994
+  title: Investor Residence Permit — Presidential Decision No. 11994 (Concept DOI — all versions; prior archived v0.4.1 DOI 10.5281/zenodo.24686659; v0.5.0 STAGED)
   authors:
   - name: G&K Partners Law Firm
-  version: 0.4.1
-  doi: 10.5281/zenodo.24686659
+  version: 0.5.0-staged
+  doi: 10.5281/zenodo.24686658
   url: https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/
 - type: data
-  title: Turkish Citizenship Investment Routes
+  title: Turkish Citizenship Investment Routes (Concept DOI — all versions; prior archived v0.6.0 DOI 10.5281/zenodo.24801582; v0.7.0 STAGED)
   authors:
   - name: G&K Partners Law Firm
-  version: 0.6.0
-  doi: 10.5281/zenodo.24801582
-  date-released: 2026-12-04
+  version: 0.7.0-staged
+  doi: 10.5281/zenodo.24801581
   url: https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/

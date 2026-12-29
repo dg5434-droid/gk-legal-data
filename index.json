@@ -1,11 +1,11 @@
 {
-  "version": "0.4.1",
-  "status": "APPROVED_FOR_PUBLIC_RELEASE",
+  "version": "0.5.0",
+  "status": "STAGED",
   "datasets": [
     {
       "dataset_id": "GK-LD-001",
       "title": "Investor Residence Permit — Presidential Decision No. 11994",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "record_count": 15,
       "json": "investor-residence-11994.json",
       "csv": "investor-residence-11994.csv",
@@ -14,19 +14,21 @@
       "license_scope": "Creative Commons Attribution 4.0 International (CC BY 4.0) applies to the original dataset and editorial summaries upon authorized public release. Third-party source materials are excluded.",
       "landing_page": "https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/",
       "github_pages": "https://dg5434-droid.github.io/gk-legal-data/",
-      "doi": "https://doi.org/10.5281/zenodo.24686659",
+      "doi": null,
       "concept_doi": "https://doi.org/10.5281/zenodo.24686658",
-      "zenodo_record": "https://zenodo.org/records/24686659",
-      "scope_limitations": "This dataset describes Decision No. 11994 only. Separate implementing guidance and other applicable regulatory requirements, including investment fund access and qualified-investor rules, have not been independently verified for this dataset. The stated minimum investment does not establish eligibility or entitlement to a residence permit.",
+      "scope_limitations": "This dataset describes Presidential Decision No. 11994 (Official Gazette No. 33434, 18 November 2026) only, verified directly against the live Official Gazette PDF on 29 December 2026. Separate Ministry of Interior implementing rules (Art. 3), individual bank/regulator operational circulars, and separate SPK qualified-investor access requirements for GYF/GSYF units (including SPK Principle Decisions i-SPK.37.10 of 26 October 2026 and i-SPK.37.11 of 25 November 2026) are not governed by Decision No. 11994 itself and must be verified separately. Stated minimum thresholds do not establish entitlement to a residence permit.",
       "sha256": {
-        "json": "b8353bb303c0d437d87737adce34653a29260fdf8cbecc06b358c099c5ca811c",
-        "csv": "5b81d883757dc6f862d9795a72e1819af44fb9f3b6081911dac754ba9697c91a"
-      }
+        "json": "0336a665313cba458dc9c7ac7ccecb3e24d060280741bfa5e24fff2e743edc62",
+        "csv": "4ee53304d5bcd6356d5202fa2c30bfee92a92c2f8b7aa05d3aa5dd4ddd370e04"
+      },
+      "release_status": "STAGED",
+      "prior_version_doi": "https://doi.org/10.5281/zenodo.24686659",
+      "prior_zenodo_record": "https://zenodo.org/records/24686659"
     },
     {
       "dataset_id": "GK-LD-002",
       "title": "Turkish Citizenship Investment Routes",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "record_count": 13,
       "json": "citizenship-investment-routes/citizenship-investment-routes.json",
       "csv": "citizenship-investment-routes/citizenship-investment-routes.csv",
@@ -35,27 +37,39 @@
       "license": "CC-BY-4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "license_scope": "Original dataset and editorial summaries only; third-party source materials excluded.",
-      "scope_limitations": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The 13 records reflect the Article 20 text reviewed on 30 November 2026. On 13 December 2026, the Ministry of Justice UYAP amendment table for Regulation 2010/139 showed Decision No. 7938, effective 12 December 2023, as the latest amendment to Article 20. No later amendment was identified in the sources checked. This follow-up covered amendment history only. The consolidated PDF could not be retrieved again, and no exhaustive Gazette review is claimed. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.",
+      "scope_limitations": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139), updated on 29 December 2026 (v0.7.0 STAGED). The 13 records reflect the Article 20 text reviewed on 30 November 2026 (amendments through Presidential Decision No. 7938, effective 12 December 2023, confirmed via Ministry of Justice UYAP amendment table on 13 December 2026), supplemented with verified 2025–2026 implementing regulatory updates from TCMB (KKM repeal 2026/1–2, YUVAM 2022/7 carve-out, 1 October 2026 FX instruction amendment), Presidential Decision No. 10041 (9 July 2025 stopaj rates), and SPK (i-SPK.37.10 [75/1899] and i-SPK.37.11 [88/2084]). Consolidated mevzuat.gov.tr PDF was not re-fetched directly on 29 December 2026 and no exhaustive Gazette review is claimed. Unverified 2027 tariffs are excluded. Investment thresholds are not an entitlement to citizenship; this is general legal research information, not individual legal, investment or tax advice.",
       "sha256": {
-        "json": "3769965c2942cf1fb5c6bb01b00e59f4f261a3c002416628be865f8426419c64",
-        "csv": "b048f5bb8abec514e4c3a6c8a641fc50923156147d574a5d575e53686d93e859"
+        "json": "7ca0fe20960ce4d44e44f8887e158233e972d390fae77d60a055143cf391a0ef",
+        "csv": "b14521c951c3f332645b5faa167da44532c4d12e4672d9de404f3ed257a8dd00"
       },
-      "doi": "https://doi.org/10.5281/zenodo.24801582",
+      "doi": null,
       "concept_doi": "https://doi.org/10.5281/zenodo.24801581",
-      "zenodo_record": "https://zenodo.org/records/24801582",
       "amendment_review": {
-        "reviewed_on": "2026-12-13",
-        "scope": "Article 20 amendment history only",
-        "latest_amendment_identified": "7938",
-        "effective_on": "2023-12-12",
+        "reviewed_on": "2026-12-29",
+        "prior_uyap_amendment_check": "2026-12-13",
+        "latest_statutory_amendment_to_article_20_identified": "Presidential Decision No. 7938",
+        "latest_statutory_amendment_effective_on": "2023-12-12",
+        "post_2023_implementing_updates_logged_through_2026": [
+          "TCMB corporate KKM termination (15 February 2025) and individual KKM termination excluding YUVAM (TCMB Press Release 2025-45, 23 August 2025)",
+          "TCMB Communiqués No. 2026/1 and No. 2026/2 (Official Gazette, 24 January 2026, repealing KKM Communiqués No. 2021/14 and No. 2021/16; YUVAM Communiqué No. 2022/7 remains in force subject to bank confirmation)",
+          "TCMB Citizenship Foreign-Exchange Instruction dated 16 May 2022 (Articles 4, 6-9), amended effective 1 October 2026",
+          "Presidential Decision No. 10041 (Official Gazette No. 32951, 9 July 2025: TL deposit/participation withholding tax rates 17.5% <=6 months, 15% 6-12 months, 10% >12 months)",
+          "SPK Principle Decisions i-SPK.37.10 (Decision No. 75/1899, 26 October 2026: TRY 50M financial-asset / TRY 25M quarterly volume criteria) and i-SPK.37.11 (Decision No. 88/2084, 25 November 2026: narrow GSYF carve-out for Laws No. 4691/5746 and pre-26 October 2026 commitments)"
+        ],
         "sources": [
           "https://mevzuat.adalet.gov.tr/mevzuat/116845",
-          "https://www.resmigazete.gov.tr/eskiler/2023/12/20231212-31.pdf"
+          "https://www.resmigazete.gov.tr/eskiler/2023/12/20231212-31.pdf",
+          "https://spk.gov.tr/duyurular/basin-duyurulari/2026/basin-duyurusu_2",
+          "https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf"
         ],
-        "applies_to_version": "0.6.0"
-      }
+        "verification_boundary": "No later statutory amendment to Regulation No. 2010/139 Article 20 beyond Decision No. 7938 (12 December 2023) was identified in the checked UYAP/public sources; consolidated mevzuat.gov.tr PDF was not re-fetched directly on 29 December 2026 and no exhaustive Official Gazette audit is claimed. 2027 official tariffs/fee schedules are excluded as not yet in force."
+      },
+      "release_status": "STAGED",
+      "prior_version_doi": "https://doi.org/10.5281/zenodo.24801582",
+      "prior_zenodo_record": "https://zenodo.org/records/24801582"
     }
   ],
   "catalog_id": "GK-LEGAL-DATA-CENTER",
-  "description": "Institutional catalog of published G&K Partners legal reference datasets. Dataset versions are specified per entry."
+  "description": "Institutional catalog of published G&K Partners legal reference datasets. Dataset versions are specified per entry.",
+  "updated_on": "2026-12-29"
 }
