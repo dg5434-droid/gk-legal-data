@@ -1,13 +1,18 @@
 {
   "dataset_id": "GK-LD-002",
   "title": "Turkish Citizenship Investment Routes",
-  "version": "0.6.0",
-  "status": "APPROVED_FOR_RELEASE_SCOPE_LIMITED",
+  "version": "0.7.0",
+  "status": "PUBLISHED",
   "language": "en",
   "jurisdiction": "TR",
-  "legal_reviewed_on": "2026-11-30",
+  "legal_reviewed_on": "2026-12-29",
   "related_existing_pages": [
-    "https://www.gkconsultation.com/turkish-citizenship-by-investment/"
+    "https://www.gkconsultation.com/turkish-citizenship-by-investment/",
+    "https://www.gkconsultation.com/turkish-citizenship-by-investment/real-estate/",
+    "https://www.gkconsultation.com/turkish-citizenship-by-investment/bank-deposit/",
+    "https://www.gkconsultation.com/turkish-citizenship-by-investment/investment-funds/",
+    "https://www.gkconsultation.com/turkish-citizenship-by-investment/fixed-capital/",
+    "https://www.gkconsultation.com/turkish-citizenship-by-investment/employment-creation/"
   ],
   "records": [
     {
@@ -16,8 +21,8 @@
       "rule_summary": "Qualifying fixed capital investment; agency-specific conditions apply.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(2)(a)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": 500000,
       "minimum_jobs": null,
       "retention_months": null,
@@ -25,8 +30,8 @@
       "additional_source_url": "https://www.nvi.gov.tr/sss-vatandaslik-hizmetleri",
       "limitations": "No retention period is specified in this particular statutory subparagraph; null is not a waiver of agency-specific conditions. Meeting a threshold is not a right to citizenship.",
       "investment_currency_basis": "USD or equivalent foreign currency",
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-purchase",
@@ -34,17 +39,17 @@
       "rule_summary": "Purchase of qualifying condominium title, construction servitude title or plot classified as land with a building, with a three-year non-sale annotation in the land register.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(2)(b)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": 400000,
       "minimum_jobs": null,
       "retention_months": 36,
       "confirming_authority": "Ministry of Environment, Urbanization and Climate Change / TKGM",
       "additional_source_url": "https://www.nvi.gov.tr/sss-vatandaslik-hizmetleri",
-      "limitations": "Meeting a threshold is not a right to citizenship. Agency procedures and other legal conditions apply. A null holding period is not a waiver. The land registry guide dated 9 December 2024 and amended circular support this threshold and undertaking; historical acquisitions and application dates require separate transition analysis.",
+      "limitations": "Confirm land registry procedures and the rules applicable at the transaction date.",
       "investment_currency_basis": "USD or equivalent foreign currency",
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete. Also supported by TKGM guide p. 1 and amended Circular 2024/4 p. 1."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-promise",
@@ -52,17 +57,17 @@
       "rule_summary": "Notarial sale promise for condominium or construction servitude property; qualifying advance payment and a three-year registered undertaking against transfer and cancellation.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(2)(b)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": 400000,
       "minimum_jobs": null,
       "retention_months": 36,
       "confirming_authority": "Ministry of Environment, Urbanization and Climate Change / TKGM",
       "additional_source_url": "https://www.resmigazete.gov.tr/fihrist?tarih=2023-12-12",
-      "limitations": "Meeting a threshold is not a right to citizenship. Agency procedures and other legal conditions apply. A null holding period is not a waiver. The land registry guide dated 9 December 2024 and amended circular support this threshold and undertaking; historical acquisitions and application dates require separate transition analysis.",
+      "limitations": "Confirm land registry procedures and the rules applicable at the transaction date.",
       "investment_currency_basis": "USD or equivalent foreign currency",
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete. Also supported by TKGM guide p. 1 and amended Circular 2024/4 p. 1."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-jobs",
@@ -70,8 +75,8 @@
       "rule_summary": "Create at least 50 jobs; agency-specific conditions apply.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(2)(c)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": null,
       "minimum_jobs": 50,
       "retention_months": null,
@@ -79,8 +84,8 @@
       "additional_source_url": "https://www.nvi.gov.tr/sss-vatandaslik-hizmetleri",
       "limitations": "No retention period is specified in this particular statutory subparagraph; null is not a waiver of agency-specific conditions. Meeting a threshold is not a right to citizenship.",
       "investment_currency_basis": null,
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-deposit",
@@ -88,17 +93,17 @@
       "rule_summary": "Deposit at a bank operating in Türkiye, retained for three years; Article 20(10) requires the resulting TRY amount to be held in a TRY deposit for three years.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(2)(ç)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": 500000,
       "minimum_jobs": null,
       "retention_months": 36,
       "confirming_authority": "BDDK",
-      "additional_source_url": "https://www.nvi.gov.tr/sss-vatandaslik-hizmetleri",
-      "limitations": "Meeting a threshold is not a right to citizenship. Agency procedures and other legal conditions apply. A null holding period is not a waiver. Article 20(10) specifies the conversion and holding of the resulting TRY deposit; confirm current BDDK/CBRT procedures.",
+      "additional_source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/8c4b805d-d942-49ad-83cf-d92f856b7e55/Turk_Vatandasligi_Kanununun_Uygulanmasina_%C4%B0liskin_Yonetmelik_Kapsaminda_Turkiye_Cumhuriyet_Merkez_Bankasina_Yapilacak_Doviz_Satisina_%C4%B0liskin_Uygulama_Talimati.pdf?MOD=AJPERES",
+      "limitations": "The bank that handles the FX sale must hold the TRY deposit. Obtain BDDK confirmation. Historical context only. The CBRT ended corporate KKM openings and renewals on 15 February 2025 and ended remaining standard KKM openings and renewals on 23 August 2025. Communiqués 2026/1 and 2026/2 repealed 2021/14 and 2021/16 on 24 January 2026. Decision 10041 applies to ordinary TRY deposit interest and participation profit shares on accounts opened or renewed from 9 July 2025. The general withholding rates are 17.5% for demand, notice and up to six months, 15% for over six months through one year and 10% for over one year. Special regimes and subsequent changes require separate review. Account maturity and the citizenship holding period are separate.",
       "investment_currency_basis": "USD or equivalent foreign currency",
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-bonds",
@@ -106,17 +111,17 @@
       "rule_summary": "Acquire government debt instruments and hold them for three years; Article 20(10) requires the resulting TRY amount to be held in TRY-denominated government debt instruments.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(2)(d)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": 500000,
       "minimum_jobs": null,
       "retention_months": 36,
       "confirming_authority": "Ministry of Treasury and Finance",
       "additional_source_url": "https://www.nvi.gov.tr/sss-vatandaslik-hizmetleri",
-      "limitations": "Meeting a threshold is not a right to citizenship. Agency procedures and other legal conditions apply. A null holding period is not a waiver. Article 20(10) specifies holding resulting TRY-denominated government debt instruments; confirm current Treasury/CBRT procedures.",
+      "limitations": "Meeting a threshold is not a right to citizenship. Agency procedures and other legal conditions apply. Article 20(10) specifies holding resulting TRY-denominated government debt instruments; confirm current Treasury/CBRT procedures.",
       "investment_currency_basis": "USD or equivalent foreign currency",
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-reif",
@@ -124,17 +129,17 @@
       "rule_summary": "Acquire qualifying real estate investment fund units and hold them for at least three years.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(2)(e)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": 500000,
       "minimum_jobs": null,
       "retention_months": 36,
       "confirming_authority": "SPK",
-      "additional_source_url": "https://spk.gov.tr/duyurular/basin-duyurulari/2026/basin-duyurusu_2",
-      "limitations": "The citizenship threshold and eligibility to acquire fund units are separate. The 26 October 2026 SPK announcement raises the relevant financial asset criterion to TRY 50 million and transaction volume criterion to TRY 25 million, and removes the earlier fund exception in i-SPK.37.7. The 25 November decision i-SPK.37.11 grants limited relief for specified companies with statutory venture-capital obligations investing in eligible venture capital funds and documented fulfilment of pre-26 October venture capital fund commitments until those commitments end. These exceptions are not a blanket exemption for citizenship investors. Full classification, transition requirements and applicability require separate review; no claim that the route is closed. Official bulletin: https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf The 25 November decision concerns only specified venture capital fund transactions, not a general real estate fund exception. A complete current classification and transition analysis is not provided by this dataset.",
+      "additional_source_url": "https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf",
+      "limitations": "Fund access requires separate classification. SPK i-SPK.37.10 (26 October 2026) raised the financial asset criterion to TRY 50 million and the transaction volume criterion to TRY 25 million. These criteria serve different classification tests. Check the applicable transition rules. Under i-SPK.37.11 (25 November 2026), pre-19 December 2025 financial thresholds apply to qualifying GSYF subscriptions by companies solely to meet statutory obligations under Laws 4691 or 5746 in funds meeting Ministry of Industry and Technology criteria. They also apply to fulfilment of GSYF commitments made before 26 October 2026 only until completion and subject to the fund founder obtaining documentary evidence. Neither exception extends generally to GYF purchases or citizenship investors.",
       "investment_currency_basis": "USD or equivalent foreign currency",
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete. SPK press announcement of 26 October 2026 and independently retrieved SPK bulletin 2026/85 (section F; text reviewed)."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-vcif",
@@ -142,17 +147,17 @@
       "rule_summary": "Acquire qualifying venture capital investment fund units and hold them for at least three years.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(2)(e)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": 500000,
       "minimum_jobs": null,
       "retention_months": 36,
       "confirming_authority": "SPK",
-      "additional_source_url": "https://spk.gov.tr/duyurular/basin-duyurulari/2026/basin-duyurusu_2",
-      "limitations": "The citizenship threshold and eligibility to acquire fund units are separate. The 26 October 2026 SPK announcement raises the relevant financial asset criterion to TRY 50 million and transaction volume criterion to TRY 25 million, and removes the earlier fund exception in i-SPK.37.7. The 25 November decision i-SPK.37.11 grants limited relief for specified companies with statutory venture-capital obligations investing in eligible venture capital funds and documented fulfilment of pre-26 October venture capital fund commitments until those commitments end. These exceptions are not a blanket exemption for citizenship investors. Full classification, transition requirements and applicability require separate review; no claim that the route is closed. Official bulletin: https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf The 25 November decision concerns only specified venture capital fund transactions, not a general real estate fund exception. A complete current classification and transition analysis is not provided by this dataset.",
+      "additional_source_url": "https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf",
+      "limitations": "Fund access requires separate classification. SPK i-SPK.37.10 (26 October 2026) raised the financial asset criterion to TRY 50 million and the transaction volume criterion to TRY 25 million. These criteria serve different classification tests. Check the applicable transition rules. Under i-SPK.37.11 (25 November 2026), pre-19 December 2025 financial thresholds apply to qualifying GSYF subscriptions by companies solely to meet statutory obligations under Laws 4691 or 5746 in funds meeting Ministry of Industry and Technology criteria. They also apply to fulfilment of GSYF commitments made before 26 October 2026 only until completion and subject to the fund founder obtaining documentary evidence. Neither exception extends generally to GYF purchases or citizenship investors.",
       "investment_currency_basis": "USD or equivalent foreign currency",
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete. SPK press announcement of 26 October 2026 and independently retrieved SPK bulletin 2026/85 (section F; text reviewed)."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-pension",
@@ -160,26 +165,26 @@
       "rule_summary": "Contribute the qualifying amount to the private pension system, retain it in SEDDK-designated funds and remain in the system for three years; Article 20(10) governs the resulting TRY amounts.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(2)(f)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": 500000,
       "minimum_jobs": null,
       "retention_months": 36,
       "confirming_authority": "SEDDK",
       "additional_source_url": "https://www.nvi.gov.tr/sss-vatandaslik-hizmetleri",
-      "limitations": "Meeting a threshold is not a right to citizenship. Agency procedures and other legal conditions apply. A null holding period is not a waiver. Article 20(10) specifies holding resulting TRY in designated pension funds; confirm current SEDDK/CBRT procedures.",
+      "limitations": "Meeting a threshold is not a right to citizenship. Agency procedures and other legal conditions apply. Article 20(10) specifies holding resulting TRY in designated pension funds; confirm current SEDDK/CBRT procedures.",
       "investment_currency_basis": "USD or equivalent foreign currency",
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-fx-rate",
       "subject": "Conversion rate basis",
-      "rule_summary": "The relevant monetary amounts use the CBRT effective selling rate and/or cross exchange rate on the determination date.",
+      "rule_summary": "Use the CBRT banknote selling rate and/or cross rate on the determination date to establish monetary thresholds. The bank transaction rate is addressed separately.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(6)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": null,
       "minimum_jobs": null,
       "retention_months": null,
@@ -187,8 +192,8 @@
       "additional_source_url": null,
       "limitations": "Specific operational exchange rate and determination procedures require agency/CBRT confirmation.",
       "investment_currency_basis": null,
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-route-switch",
@@ -196,8 +201,8 @@
       "rule_summary": "The regulation permits switching between investment types to complete the specified holding period.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(8)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": null,
       "minimum_jobs": null,
       "retention_months": null,
@@ -205,8 +210,8 @@
       "additional_source_url": null,
       "limitations": "Do not infer that a particular switch is permitted without checking competent authority procedures and continuity.",
       "investment_currency_basis": null,
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-agency-procedures",
@@ -214,8 +219,8 @@
       "rule_summary": "The authority determining the investment sets the methods and principles for establishing compliance with the investment type and amount.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(9)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": null,
       "minimum_jobs": null,
       "retention_months": null,
@@ -223,8 +228,8 @@
       "additional_source_url": null,
       "limitations": "Separate implementation rules remain necessary.",
       "investment_currency_basis": null,
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     },
     {
       "record_id": "C-fx-sale",
@@ -232,23 +237,53 @@
       "rule_summary": "For the routes in Art. 20(2)(b), (ç), (d), (e) and (f), the specified foreign currency is sold before the transaction to a bank operating in Türkiye and by that bank to CBRT. The paragraph expressly requires the resulting TRY amounts for (ç), (d) and (f) to be held for three years in TRY deposits, TRY government debt instruments and the designated pension funds, respectively.",
       "legal_reference": "Citizenship Implementation Regulation, Art. 20(10)",
       "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
-      "evidence_status": "SUPPLIED_ARTICLE_20_TEXT_AND_IMAGE_COMPARED",
-      "source_checked_on": "2026-11-30",
+      "evidence_status": "CONSOLIDATED_ARTICLE_20_CHECKED",
+      "source_checked_on": "2026-12-29",
       "investment_min_usd": null,
       "minimum_jobs": null,
       "retention_months": null,
       "confirming_authority": null,
-      "additional_source_url": null,
-      "limitations": "CBRT operational rules apply. The foreign-currency sale clause covers five subparagraphs; the subsequent express TRY retention sentence covers only (ç), (d), and (f). Do not extend that sentence to property or fund units by inference. This is not a comprehensive DAB or payment guide.",
+      "additional_source_url": "https://www.tcmb.gov.tr/wps/wcm/connect/8c4b805d-d942-49ad-83cf-d92f856b7e55/Turk_Vatandasligi_Kanununun_Uygulanmasina_%C4%B0liskin_Yonetmelik_Kapsaminda_Turkiye_Cumhuriyet_Merkez_Bankasina_Yapilacak_Doviz_Satisina_%C4%B0liskin_Uygulama_Talimati.pdf?MOD=AJPERES",
+      "limitations": "Under the CBRT instruction as amended on 1 October 2026, the purchase rate is announced at 11:00. Banks sell USD, EUR, GBP or CHF to the CBRT after converting other currencies where needed. Once the CBRT purchase is complete, the sale cannot be reversed. For deposits, the bank handling the FX sale must hold the TRY deposit.",
       "investment_currency_basis": null,
-      "current_review_status": "SOURCE_TEXT_REVIEWED_SCOPE_LIMITED",
-      "source_provenance": "Reviewed copy of the consolidated Regulation (2010/139), 21.5.2010139.pdf; Article 20 compared visually and textually on 30 November 2026, PDF pp. 7-8 (printed pp. 5633-5634). Amendment table ends on 12 December 2023. Independent verification of subsequent amendments is incomplete."
+      "current_review_status": "REVIEWED_2026-12-29",
+      "source_provenance": "Consolidated Regulation 2010/139, Article 20, PDF pages 7–8, checked directly on 29 December 2026. See the source report for supplementary notes."
     }
   ],
-  "source_review_date": "2026-11-30",
+  "source_review_date": "2026-12-29",
   "publisher": "G&K Partners Law Firm",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "license_scope": "Original dataset and editorial summaries only; third-party source materials excluded.",
-  "scope_limitations": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice."
+  "scope_limitations": "Article 20 of Regulation 2010/139, checked against the consolidated text on 29 December 2026. Selected implementation notes cover currency sales, deposits and fund access. This review does not cover all agency procedures or individual eligibility. Meeting a threshold does not confer citizenship.",
+  "prior_published_version": "0.6.0",
+  "prior_version_doi": "https://doi.org/10.5281/zenodo.24801582",
+  "concept_doi": "https://doi.org/10.5281/zenodo.24801581",
+  "version_doi": null,
+  "zenodo_status": "NO_VERSION_DOI_ASSIGNED",
+  "amendment_review": {
+    "reviewed_on": "2026-12-29",
+    "prior_uyap_amendment_check": "2026-12-13",
+    "latest_statutory_amendment_to_article_20_identified": "Presidential Decision No. 7938",
+    "latest_statutory_amendment_effective_on": "2023-12-12",
+    "post_2023_implementing_updates_logged_through_2026": [
+      "Historical context only. The CBRT ended corporate KKM openings and renewals on 15 February 2025 and ended remaining standard KKM openings and renewals on 23 August 2025. Communiqués 2026/1 and 2026/2 repealed 2021/14 and 2021/16 on 24 January 2026.",
+      "Under the CBRT instruction as amended on 1 October 2026, the purchase rate is announced at 11:00. Banks sell USD, EUR, GBP or CHF to the CBRT after converting other currencies where needed. Once the CBRT purchase is complete, the sale cannot be reversed. For deposits, the bank handling the FX sale must hold the TRY deposit.",
+      "Decision 10041 applies to ordinary TRY deposit interest and participation profit shares on accounts opened or renewed from 9 July 2025. The general withholding rates are 17.5% for demand, notice and up to six months, 15% for over six months through one year and 10% for over one year. Special regimes and subsequent changes require separate review. Account maturity and the citizenship holding period are separate.",
+      "Fund access requires separate classification. SPK i-SPK.37.10 (26 October 2026) raised the financial asset criterion to TRY 50 million and the transaction volume criterion to TRY 25 million. These criteria serve different classification tests. Check the applicable transition rules. Under i-SPK.37.11 (25 November 2026), pre-19 December 2025 financial thresholds apply to qualifying GSYF subscriptions by companies solely to meet statutory obligations under Laws 4691 or 5746 in funds meeting Ministry of Industry and Technology criteria. They also apply to fulfilment of GSYF commitments made before 26 October 2026 only until completion and subject to the fund founder obtaining documentary evidence. Neither exception extends generally to GYF purchases or citizenship investors."
+    ],
+    "sources": [
+      "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
+      "https://www.tcmb.gov.tr/wps/wcm/connect/8c4b805d-d942-49ad-83cf-d92f856b7e55/Turk_Vatandasligi_Kanununun_Uygulanmasina_%C4%B0liskin_Yonetmelik_Kapsaminda_Turkiye_Cumhuriyet_Merkez_Bankasina_Yapilacak_Doviz_Satisina_%C4%B0liskin_Uygulama_Talimati.pdf?MOD=AJPERES",
+      "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Ffileadmin%2Fbeyannamerehberi%2F2026%2F2026_Gecici67.pdf",
+      "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb%20tr/main%20menu/duyurular/basin/2025/duy2025-45",
+      "https://www.resmigazete.gov.tr/24.01.2026",
+      "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb%2Btr/main%2Bmenu/duyurular/basin/2025/duy2025-12",
+      "https://mevzuat.spk.gov.tr/api/IlkeKarari/File/387",
+      "https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf",
+      "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf",
+      "https://www.tcmb.gov.tr/wps/wcm/connect/8c4b805d-d942-49ad-83cf-d92f856b7e55/Turk_Vatandasligi_Kanununun_Uygulanmasina_%C4%B0liskin_Yonetmelik_Kapsaminda_Turkiye_Cumhuriyet_Merkez_Bankasina_Yapilacak_Doviz_Satisina_%C4%B0liskin_Uygulama_Talimati.pdf?MOD=AJPERES"
+    ],
+    "verification_boundary": "The 13 December UYAP history check was followed by direct review of the consolidated Article 20 on 29 December 2026. No exhaustive Gazette search is claimed."
+  }
 }

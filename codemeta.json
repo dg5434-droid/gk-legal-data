@@ -26,21 +26,22 @@
       "@type": "Dataset",
       "identifier": "GK-LD-001",
       "name": "Investor Residence Permit — Presidential Decision No. 11994",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "url": "https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/",
-      "description": "This dataset describes Decision No. 11994 only. Separate implementing guidance and other applicable regulatory requirements, including investment fund access and qualified-investor rules, have not been independently verified for this dataset. The stated minimum investment does not establish eligibility or entitlement to a residence permit.",
-      "sameAs": "https://doi.org/10.5281/zenodo.24686659",
-      "citation": "https://doi.org/10.5281/zenodo.24686658"
+      "description": "This dataset describes Presidential Decision No. 11994 (Official Gazette No. 33434, 18 November 2026) only, verified directly against the live Official Gazette PDF on 29 December 2026. Separate Ministry of Interior implementing rules (Art. 3), individual bank/regulator operational circulars, and separate SPK qualified-investor access requirements for GYF/GSYF units (including SPK Principle Decisions i-SPK.37.10 of 26 October 2026 and i-SPK.37.11 of 25 November 2026) are not governed by Decision No. 11994 itself and must be verified separately. Stated minimum thresholds do not establish entitlement to a residence permit.",
+      "citation": "https://doi.org/10.5281/zenodo.24686658",
+      "isBasedOn": "https://doi.org/10.5281/zenodo.24686659"
     },
     {
       "@type": "Dataset",
       "identifier": "GK-LD-002",
       "name": "Turkish Citizenship Investment Routes",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "url": "https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/",
-      "description": "A source-based reference to Article 20 of the Citizenship Implementation Regulation (2010/139). The reviewed consolidated text includes amendments through 12 December 2023, as shown in its amendment table. The text was reviewed on 30 November 2026; independent confirmation that no subsequent amendments exist remains unavailable. Investment thresholds are not an entitlement to citizenship. Fund acquisition eligibility, institution-specific procedures, transitional rules and detailed payment requirements must be assessed separately. This is general legal research information, not individual legal, investment or tax advice.",
-      "sameAs": "https://doi.org/10.5281/zenodo.24801582",
-      "citation": "https://doi.org/10.5281/zenodo.24801581"
+      "description": "Article 20 of Regulation 2010/139, checked against the consolidated text on 29 December 2026. Selected implementation notes cover currency sales, deposits and fund access. This review does not cover all agency procedures or individual eligibility. Meeting a threshold does not confer citizenship.",
+      "citation": "https://doi.org/10.5281/zenodo.24801581",
+      "isBasedOn": "https://doi.org/10.5281/zenodo.24801582"
     }
-  ]
+  ],
+  "dateModified": "2026-12-29"
 }
