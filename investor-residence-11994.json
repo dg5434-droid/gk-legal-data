@@ -271,6 +271,6 @@
   "prior_published_version": "0.4.1",
   "prior_version_doi": "https://doi.org/10.5281/zenodo.24686659",
   "concept_doi": "https://doi.org/10.5281/zenodo.24686658",
-  "version_doi": null,
-  "zenodo_status": "NO_VERSION_DOI_ASSIGNED"
+  "version_doi": "https://doi.org/10.5281/zenodo.25885416",
+  "zenodo_status": "PUBLISHED"
 }

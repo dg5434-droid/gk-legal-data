@@ -259,8 +259,8 @@
   "prior_published_version": "0.6.0",
   "prior_version_doi": "https://doi.org/10.5281/zenodo.24801582",
   "concept_doi": "https://doi.org/10.5281/zenodo.24801581",
-  "version_doi": null,
-  "zenodo_status": "NO_VERSION_DOI_ASSIGNED",
+  "version_doi": "https://doi.org/10.5281/zenodo.25885415",
+  "zenodo_status": "PUBLISHED",
   "amendment_review": {
     "reviewed_on": "2026-12-29",
     "prior_uyap_amendment_check": "2026-12-13",

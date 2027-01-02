@@ -1,14 +1,14 @@
 {
   "upload_type": "dataset",
-  "title": "GK-LD-001: Investor Residence Permit under Turkish Presidential Decision No. 11994",
+  "title": "GK-LD-001: Investor Residence Permit — Presidential Decision No. 11994",
   "creators": [
     {
       "name": "G&K Partners Law Firm",
       "affiliation": "Istanbul, Türkiye"
     }
   ],
-  "description": "GK-LD-001 is a 15-record English legal reference dataset describing the investor residence permit framework under Turkish Presidential Decision No. 11994. It records qualifying investment instruments, USD 150,000 and USD 200,000 thresholds, three-year and five-year permit durations, corresponding holding periods derived from Article 2, competent confirming authorities, family coverage, and the distinction between investor residence permits and exceptional acquisition of Turkish citizenship. The approved records were compared with an attorney-supplied three-page Official Gazette copy of the decision. This release does not independently verify separate implementing guidance or all other applicable regulatory conditions, including investment-fund access and qualified-investor requirements. Stated investment thresholds do not establish individual eligibility or an entitlement to residence. This is a legal reference dataset, not an official government publication or individual legal advice. JSON and CSV contain the same approved 15 records; version 0.4.1 changes public provenance metadata only; all 15 substantive records remain unchanged.",
-  "version": "0.4.1",
+  "description": "This dataset describes Presidential Decision No. 11994 (Official Gazette No. 33434, 18 November 2026) only, reviewed against the Official Gazette PDF on 29 December 2026. Separate Ministry of Interior implementing rules (Art. 3), individual bank/regulator operational circulars, and separate SPK qualified-investor access requirements for GYF/GSYF units (including SPK Principle Decisions i-SPK.37.10 of 26 October 2026 and i-SPK.37.11 of 25 November 2026) are not governed by Decision No. 11994 itself and must be verified separately. Stated minimum thresholds do not establish entitlement to a residence permit. Original summaries only are licensed; official third-party source documents excluded. Not an official publication or individual advice. 15 records in equivalent JSON and CSV.",
+  "version": "0.5.0",
   "language": "eng",
   "license": "cc-by-4.0",
   "keywords": [
@@ -36,5 +36,5 @@
       "relation": "isSupplementTo"
     }
   ],
-  "notes": "Metadata describes GK-LD-001 only. Existing version DOI: 10.5281/zenodo.24686659; concept DOI: 10.5281/zenodo.24686658. Neither DOI identifies GK-LD-002 or the whole repository. No new release or deposit is authorized by this metadata file. Third-party source materials are excluded from the license."
+  "notes": "Metadata describes GK-LD-001 only. Existing version DOI: 10.5281/zenodo.25885416; concept DOI: 10.5281/zenodo.24686658. Neither DOI identifies GK-LD-002 or the whole repository. No new release or deposit is authorized by this metadata file. Third-party source materials are excluded from the license."
 }

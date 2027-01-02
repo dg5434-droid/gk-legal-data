@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "Turkish Citizenship Investment Routes",
-  "identifier": "GK-LD-002",
+  "identifier": ["GK-LD-002", "https://doi.org/10.5281/zenodo.25885415"],
   "version": "0.7.0",
   "description": "Article 20 of Regulation 2010/139, checked against the consolidated text on 29 December 2026. Selected implementation notes cover currency sales, deposits and fund access. This review does not cover all agency procedures or individual eligibility. Meeting a threshold does not confer citizenship.",
   "inLanguage": "en",

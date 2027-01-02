@@ -28,12 +28,13 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 16071,
-      "hash": "sha256:9a4a88cc3dcfa80ad85d376744cad2b30d647f1cb9b2310271fe8126ef33900a",
+      "bytes": 16094,
+      "hash": "sha256:4a49db404f474506eef6f9ab94bb9a4c9d0297a6d4f1586088e821f0e9e500fa",
       "dataset_id": "GK-LD-001",
       "dataset_version": "0.5.0",
       "release_status": "PUBLISHED",
       "concept_doi": "https://doi.org/10.5281/zenodo.24686658",
+      "version_doi": "https://doi.org/10.5281/zenodo.25885416",
       "prior_version_doi": "https://doi.org/10.5281/zenodo.24686659"
     },
     {
@@ -50,6 +51,7 @@
       "dataset_version": "0.5.0",
       "release_status": "PUBLISHED",
       "concept_doi": "https://doi.org/10.5281/zenodo.24686658",
+      "version_doi": "https://doi.org/10.5281/zenodo.25885416",
       "prior_version_doi": "https://doi.org/10.5281/zenodo.24686659"
     },
     {
@@ -60,12 +62,13 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 23390,
-      "hash": "sha256:3f409711221df91280db1fa082a18e3ff844c3bfb40efab87d1d435f749cc852",
+      "bytes": 23413,
+      "hash": "sha256:8abf09ff141e4827199423a417acf513467612c5d051ddcd6cba28d5e6673dbe",
       "dataset_id": "GK-LD-002",
       "dataset_version": "0.7.0",
       "release_status": "PUBLISHED",
       "concept_doi": "https://doi.org/10.5281/zenodo.24801581",
+      "version_doi": "https://doi.org/10.5281/zenodo.25885415",
       "prior_version_doi": "https://doi.org/10.5281/zenodo.24801582"
     },
     {
@@ -82,6 +85,7 @@
       "dataset_version": "0.7.0",
       "release_status": "PUBLISHED",
       "concept_doi": "https://doi.org/10.5281/zenodo.24801581",
+      "version_doi": "https://doi.org/10.5281/zenodo.25885415",
       "prior_version_doi": "https://doi.org/10.5281/zenodo.24801582"
     }
   ],

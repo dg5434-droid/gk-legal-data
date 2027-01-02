@@ -9,10 +9,10 @@ Source-based English legal reference datasets on Turkish investor residence and 
 
 ## GitHub datasets · 29 December 2026
 
-| Dataset | GitHub version | Prior Published Version (Zenodo) | Records | Files | Human-readable reference |
+| Dataset | Version and Zenodo DOI | Prior Published Version (Zenodo) | Records | Files | Human-readable reference |
 |---|---|---|---|---:|---|
-| GK-LD-001 — Investor Residence Permit — Presidential Decision No. 11994 | `0.5.0` | `0.4.1` (`10.5281/zenodo.24686659`) | 15 | [JSON](investor-residence-11994.json) · [CSV](investor-residence-11994.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/) |
-| GK-LD-002 — Turkish Citizenship Investment Routes | `0.7.0` | `0.6.0` (`10.5281/zenodo.24801582`) | 13 | [JSON](citizenship-investment-routes/citizenship-investment-routes.json) · [CSV](citizenship-investment-routes/citizenship-investment-routes.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/) |
+| GK-LD-001 — Investor Residence Permit — Presidential Decision No. 11994 | `0.5.0` [10.5281/zenodo.25885416](https://doi.org/10.5281/zenodo.25885416) | `0.4.1` (`10.5281/zenodo.24686659`) | 15 | [JSON](investor-residence-11994.json) · [CSV](investor-residence-11994.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-investor-residence-under-decision-no-11994/) |
+| GK-LD-002 — Turkish Citizenship Investment Routes | `0.7.0` [10.5281/zenodo.25885415](https://doi.org/10.5281/zenodo.25885415) | `0.6.0` (`10.5281/zenodo.24801582`) | 13 | [JSON](citizenship-investment-routes/citizenship-investment-routes.json) · [CSV](citizenship-investment-routes/citizenship-investment-routes.csv) | [Reference](https://www.gkconsultation.com/legal-data-center-turkish-citizenship-investment-routes/) |
 
 ## Scope and sources
 
@@ -24,7 +24,7 @@ Article 20 of Regulation 2010/139, checked against the consolidated text on 29 D
 
 ## Citation and reuse
 
-Cite G&K Partners Law Firm, the dataset title, ID, version and GitHub commit used. The two new versions have no Zenodo version DOI. The archived identifiers in the table apply only to the earlier versions. The historical .zenodo.json describes GK-LD-001 v0.4.1 only.
+Cite G&K Partners Law Firm, the dataset title, ID, version and GitHub commit used. Use the version DOI for the exact Zenodo archive. GitHub JSON metadata now includes the assigned DOI, so its digest differs from the archived JSON. Data records and CSV files are unchanged. The .zenodo.json file covers GK-LD-001 only.
 
 - [GK-LD-001 concept DOI](https://doi.org/10.5281/zenodo.24686658)
 - [GK-LD-002 concept DOI](https://doi.org/10.5281/zenodo.24801581)

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-02 — DOI metadata only
+
+- GK-LD-001 v0.5.0 — https://doi.org/10.5281/zenodo.25885416
+- GK-LD-002 v0.7.0 — https://doi.org/10.5281/zenodo.25885415
+- Updated GitHub metadata and checksums. No changes to records or CSV files.
+
 ## 29 December 2026 · GitHub publication
 
 - GK-LD-001 advances from 0.4.1 to 0.5.0. The direct Gazette review replaces reliance on a supplied copy. The 15 record identifiers and investment terms are unchanged.
